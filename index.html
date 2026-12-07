@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<title>اقتراحات اسم شركة المقاولات</title>
+<style>
+@font-face { font-family: Kufi; src: url("fonts/NotoKufiArabic.ttf"); font-weight: 100 900; }
+@font-face { font-family: Amiri; src: url("fonts/Amiri-Regular.ttf"); font-weight: 400; }
+@font-face { font-family: Amiri; src: url("fonts/Amiri-Bold.ttf"); font-weight: 700; }
+:root {
+  --green: #0b6e4f; --green-soft: #e7f3ee; --gold: #b8892d; --gold-soft: #f8f1e2;
+  --navy: #14213d; --ink: #1f2933; --muted: #5b6670; --line: #e3e0d8; --paper: #fffdf8;
+}
+@page { size: A4; margin: 0; }
+* { box-sizing: border-box; }
+html, body { margin: 0; background: var(--paper); color: var(--ink); }
+body { font-family: Kufi, Tahoma, sans-serif; font-size: 10.5pt; line-height: 1.85; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+.page { width: 210mm; min-height: 297mm; padding: 16mm 16mm 14mm; position: relative; page-break-after: always; overflow: hidden; }
+.page:last-child { page-break-after: auto; }
+.band { position: absolute; top: 0; left: 0; right: 0; height: 6mm; display: flex; }
+.band span { flex: 1; } .b1 { background: var(--green); } .b2 { background: var(--gold); } .b3 { background: var(--navy); }
+
+header.hero { margin-top: 4mm; padding: 9mm 10mm 8mm; border-radius: 6mm; background: linear-gradient(135deg, var(--navy) 0%, #1d3557 55%, var(--green) 140%); color: #fff; position: relative; overflow: hidden; }
+header.hero::after { content: ""; position: absolute; left: -18mm; bottom: -22mm; width: 70mm; height: 70mm; border-radius: 50%; border: 10mm solid rgba(184,137,45,.25); }
+.kicker { font-size: 9pt; letter-spacing: .5px; color: #e9d29c; font-weight: 600; }
+h1 { font-family: Amiri, serif; font-size: 30pt; line-height: 1.35; margin: 2mm 0 3mm; font-weight: 700; }
+.chips { display: flex; gap: 2.5mm; flex-wrap: wrap; position: relative; z-index: 1; }
+.chip { font-size: 8.5pt; padding: .8mm 3.5mm; border-radius: 20mm; background: rgba(255,255,255,.12); border: .3mm solid rgba(255,255,255,.3); }
+
+.intro { margin: 7mm 0 5mm; padding: 5mm 6mm; background: var(--gold-soft); border-right: 1.5mm solid var(--gold); border-radius: 2mm; font-size: 10.5pt; }
+.intro b { color: var(--green); }
+
+h2 { font-size: 14pt; color: var(--navy); margin: 7mm 0 3.5mm; display: flex; align-items: center; gap: 3mm; font-weight: 800; }
+h2 .num { width: 9mm; height: 9mm; border-radius: 50%; background: var(--green); color: #fff; display: inline-flex; align-items: center; justify-content: center; font-size: 10pt; flex: none; }
+h2 .star { background: var(--gold); }
+
+.cards { display: grid; grid-template-columns: 1fr 1fr; gap: 4mm; }
+.card { background: #fff; border: .3mm solid var(--line); border-radius: 3mm; padding: 4.5mm 5mm; break-inside: avoid; }
+.card .en { font-family: Georgia, "Times New Roman", serif; font-size: 15pt; font-weight: 700; color: var(--navy); direction: ltr; text-align: right; }
+.card .row { font-size: 9.5pt; margin-top: 1.5mm; }
+.card .lbl { display: inline-block; min-width: 15mm; font-weight: 700; font-size: 8.5pt; padding: 0 2mm; border-radius: 1mm; margin-left: 2mm; text-align: center; }
+.lbl.ar { background: var(--green-soft); color: var(--green); }
+.lbl.ng { background: var(--gold-soft); color: #8a6417; }
+.lbl.why { background: #e8ecf4; color: var(--navy); }
+.latin { font-family: Georgia, serif; font-weight: 700; direction: ltr; unicode-bidi: isolate; }
+
+.tbl { width: 100%; border-collapse: separate; border-spacing: 0; border: .3mm solid var(--line); border-radius: 3mm; overflow: hidden; background: #fff; font-size: 9.5pt; }
+.tbl th { background: var(--navy); color: #fff; font-weight: 700; padding: 2.5mm 3mm; text-align: right; font-size: 9.5pt; }
+.tbl td { padding: 3mm; border-top: .3mm solid var(--line); vertical-align: top; }
+.tbl tr:nth-child(even) td { background: #faf7ef; }
+.tbl td.en { font-family: Georgia, serif; font-weight: 700; font-size: 11.5pt; color: var(--navy); direction: ltr; text-align: right; white-space: nowrap; }
+.tbl td:nth-child(2) { color: var(--green); font-weight: 700; white-space: nowrap; }
+.emo { font-family: "Segoe UI Emoji", sans-serif; font-size: 15pt; } .list { display: grid; gap: 3mm; }
+.item { display: flex; gap: 4mm; align-items: baseline; background: #fff; border: .3mm solid var(--line); border-radius: 3mm; padding: 3.5mm 5mm; break-inside: avoid; }
+.item .en { font-family: Georgia, serif; font-size: 13pt; font-weight: 700; color: var(--navy); direction: ltr; white-space: nowrap; min-width: 50mm; text-align: right; }
+.item p { margin: 0; font-size: 9.8pt; }
+.note { font-size: 9.8pt; color: var(--muted); margin: 0 0 3mm; }
+
+.picks { display: grid; gap: 3mm; }
+.pick { display: flex; gap: 4mm; align-items: center; background: linear-gradient(90deg, #fff 0%, var(--gold-soft) 100%); border: .3mm solid #e6d5ad; border-radius: 3mm; padding: 4mm 5mm; }
+.medal { width: 11mm; height: 11mm; border-radius: 50%; background: var(--gold); color: #fff; font-weight: 800; font-size: 13pt; display: flex; align-items: center; justify-content: center; flex: none; }
+.pick .en { font-family: Georgia, serif; font-size: 14pt; font-weight: 700; color: var(--navy); }
+.pick p { margin: .5mm 0 0; font-size: 9.8pt; }
+
+.warn { margin-top: 7mm; padding: 5mm 6mm; border-radius: 3mm; background: var(--green-soft); border: .3mm solid #bcdccd; font-size: 10pt; }
+.warn b.t { color: var(--green); }
+footer { position: absolute; bottom: 8mm; left: 16mm; right: 16mm; display: flex; justify-content: space-between; font-size: 8pt; color: var(--muted); border-top: .3mm solid var(--line); padding-top: 2mm; }
+</style>
+<style>
+.tbl td.nm, .item .nm, .pick .nm { font-family: Amiri, serif; font-weight: 700; color: var(--navy); direction: rtl; }
+.tbl td.nm { font-size: 13pt; white-space: nowrap; }
+.item .nm { font-size: 14pt; min-width: 58mm; white-space: nowrap; }
+.pick .nm { font-size: 16pt; }
+.item { padding: 2.6mm 5mm; }
+.list { gap: 2.4mm; }
+.item p { font-size: 9.2pt; line-height: 1.7; }
+.item { align-items: center; }
+.idx { color: var(--gold); font-family: Kufi, sans-serif; font-size: 9pt; font-weight: 800; margin-left: 1.5mm; }
+.warn ul { margin: 2mm 0 0; padding-right: 5mm; }
+.warn li { margin-bottom: 1mm; }
+</style>
+</head>
+<body>
+
+<section class="page">
+  <div class="band"><span class="b1"></span><span class="b2"></span><span class="b3"></span></div>
+  <header class="hero">
+    <div class="kicker">اقتراحات اسم لشركة مقاولات</div>
+    <h1>اسمٌ عربي بروحٍ بريطانية<br>لشركة مقاولات في المدينة</h1>
+    <div class="chips">
+      <span class="chip">مقاولات</span><span class="chip">شركة بريطانية الأصل</span><span class="chip">اسم عربي</span><span class="chip">السعودية</span>
+    </div>
+  </header>
+
+  <div class="intro">
+    هاي 20 اقتراح، قسمتهم قسمين: <b>10 أسماء إلها علاقة بالمقاولات</b> و<b>10 أسماء عامة</b>. الفكرة إني جمعت كلمة عربية أصيلة مع اسم مكان بريطاني، متل حجر يورك ومدماك هايلاند، لأن هالتركيب نادر كتير بالسجل التجاري السعودي. وهيك بتزيد فرصة إن وزارة التجارة توافق عالاسم بسرعة، وبيضل الاسم يحكي قصة صاحب الشركة الجاي من بريطانيا.
+  </div>
+
+  <h2><span class="emo">⭐</span>أقوى الاقتراحات</h2>
+  <table class="tbl">
+    <thead><tr><th>الاسم</th><th>المعنى</th><th>الصلة ببريطانيا</th><th>ليش بيمشي</th></tr></thead>
+    <tbody>
+      <tr><td class="nm">حجر يورك للمقاولات</td><td>حجر البناء</td><td>حجر يورك نوع حجر بناء بريطاني مشهور من مئات السنين</td><td>بيحكي عن البناء والجودة البريطانية بكلمتين، ونادر جداً بالسعودية</td></tr>
+      <tr><td class="nm">مِدماك هايلاند للمقاولات</td><td>صف الحجر بالبناء</td><td>هايلاند هي المرتفعات الاسكتلندية</td><td>كلمة «مدماك» عربية أصيلة وقليلة الاستعمال بالأسماء التجارية</td></tr>
+      <tr><td class="nm">صدى ألبيون</td><td>الصوت والأثر</td><td>ألبيون هو الاسم القديم لبريطانيا</td><td>اسم عام بيصلح لأي نشاط مستقبلاً، وما في شي بيشبهه</td></tr>
+      <tr><td class="nm">ركائز التيمز للمقاولات</td><td>الأعمدة والأساسات</td><td>التيمز نهر لندن المعروف</td><td>«ركائز» بتعطي إحساس بالثبات، والتيمز بيربط الاسم بلندن مباشرة</td></tr>
+    </tbody>
+  </table>
+  <footer><span>اقتراحات اسم الشركة</span><span>1</span></footer>
+</section>
+
+<section class="page">
+  <div class="band"><span class="b1"></span><span class="b2"></span><span class="b3"></span></div>
+
+  <h2 style="margin-top:6mm"><span class="emo">🏗️</span>أسماء إلها علاقة بالمقاولات</h2>
+  <p class="note">كل اسم فيه كلمة من عالم البناء، مع مكان بريطاني بيدل على أصل الشركة:</p>
+  <div class="list">
+    <div class="item"><span class="nm"><span class="idx">1</span>حجر يورك للمقاولات</span><p>حجر رملي بيستخرجوه من مقاطعة يوركشاير بشمال إنجلترا، ومعروف بقوته وتحمّله للمطر والبرد. من مئات السنين وشوارع لندن وأرصفتها مرصوفة فيه.</p></div>
+    <div class="item"><span class="nm"><span class="idx">2</span>مِدماك هايلاند للمقاولات</span><p>المدماك صف الحجر بالبناء. هايلاند هي المرتفعات بشمال اسكتلندا، مشهورة بجبالها وبحيراتها، متل بحيرة لوخ نِس، وبقلاعها الحجرية القديمة.</p></div>
+    <div class="item"><span class="nm"><span class="idx">3</span>ركائز التيمز للمقاولات</span><p>الركائز هي الأساسات، والتيمز نهر لندن.</p></div>
+    <div class="item"><span class="nm"><span class="idx">4</span>صرح وندسور للمقاولات</span><p>الصرح البناء العالي الشامخ. وندسور مدينة غرب لندن، فيها قلعة وندسور، أقدم وأكبر قلعة لسا مسكونة بالعالم، ومن مقرات العائلة المالكة البريطانية.</p></div>
+    <div class="item"><span class="nm"><span class="idx">5</span>لَبِنة أكسفورد للمقاولات</span><p>اللبنة أساس كل بناء. أكسفورد مدينة بإنجلترا فيها جامعة أكسفورد، أقدم جامعة بالدول اللي بتحكي إنجليزي، ومعروفة بمبانيها الحجرية التاريخية.</p></div>
+    <div class="item"><span class="nm"><span class="idx">6</span>عُمُد بريستول للمقاولات</span><p>العُمُد جمع عمود. بريستول مدينة ساحلية بجنوب غرب إنجلترا، كانت من أهم موانئ بريطانيا عبر التاريخ، ومشهورة بجسر كليفتون المعلّق.</p></div>
+    <div class="item"><span class="nm"><span class="idx">7</span>جسور كامدن للمقاولات</span><p>الجسور رمز للمشاريع الكبيرة. كامدن حي بشمال لندن، مشهور بأسواقه الشعبية وقناة ريجنت المائية والجسور الحديدية القديمة اللي فوقها.</p></div>
+    <div class="item"><span class="nm"><span class="idx">8</span>أساس برنتلي للمقاولات</span><p>«برنتلي» مو اسم منطقة، هو اسم عائلة إنجليزي قديم وقليل الانتشار. بيعطي الاسم طابع بريطاني، وبيخلي التشابه مع أي اسم بالسعودية شبه مستحيل.</p></div>
+    <div class="item"><span class="nm"><span class="idx">9</span>طوب كوتسوولد للمقاولات</span><p>الطوب حجر البناء. كوتسوولد منطقة ريفية بجنوب غرب إنجلترا، مصنّفة رسمياً منطقة جمال طبيعي استثنائي، ومشهورة بقراها المبنية من الحجر الجيري بلونه العسلي.</p></div>
+    <div class="item"><span class="nm"><span class="idx">10</span>قوس مانشستر للمقاولات</span><p>القوس من أجمل عناصر العمارة. مانشستر من أكبر مدن بريطانيا، ومهد الثورة الصناعية وصناعة النسيج، ومشهورة عالمياً بناديي مانشستر يونايتد ومانشستر سيتي.</p></div>
+  </div>
+  <footer><span>اقتراحات اسم الشركة</span><span>2</span></footer>
+</section>
+
+<section class="page">
+  <div class="band"><span class="b1"></span><span class="b2"></span><span class="b3"></span></div>
+
+  <h2 style="margin-top:6mm"><span class="emo">✨</span>أسماء عامة</h2>
+  <p class="note">أسماء ما إلها علاقة مباشرة بالمقاولات، بتنفع إذا توسّع نشاط الشركة لمجالات تانية بعدين:</p>
+  <div class="list">
+    <div class="item"><span class="nm"><span class="idx">1</span>صدى ألبيون</span><p>ألبيون أقدم اسم معروف لجزيرة بريطانيا، معناه «الأبيض»، نسبة لمنحدرات دوفر البيضاء اللي بتشوفها السفن أول ما توصل. والصدى هو الأثر اللي بيضل.</p></div>
+    <div class="item"><span class="nm"><span class="idx">2</span>أَلَق ديفون</span><p>الألق اللمعان والإشراق. ديفون مقاطعة بجنوب غرب إنجلترا، إلها شواطئ على بحرين، ومشهورة بريفها الأخضر ومحمية دارتمور الطبيعية.</p></div>
+    <div class="item"><span class="nm"><span class="idx">3</span>نَوء الشمال</span><p>النوء كلمة عربية قديمة مرتبطة بالمطر والخير، والشمال إشارة لبريطانيا.</p></div>
+    <div class="item"><span class="nm"><span class="idx">4</span>بصمة كنزنغتون</span><p>كنزنغتون من أرقى أحياء غرب وسط لندن، فيها قصر كنزنغتون وحدائقه، وأشهر متاحف لندن متل متحف التاريخ الطبيعي ومتحف فيكتوريا وألبرت.</p></div>
+    <div class="item"><span class="nm"><span class="idx">5</span>رصانة ويلز</span><p>الرصانة يعني الثبات والجدية. ويلز وحدة من الدول الأربعة اللي بتتكوّن منها بريطانيا، بغربها، عاصمتها كارديف، ومشهورة بجبالها وقلاعها الكتيرة.</p></div>
+    <div class="item"><span class="nm"><span class="idx">6</span>غيمة هايد</span><p>نسبة لهايد بارك، أكبر وأشهر حديقة بوسط لندن، فيها بحيرة سربنتاين وركن الخطباء المعروف. والغيمة رمز الخير.</p></div>
+    <div class="item"><span class="nm"><span class="idx">7</span>ناصية الأفق البعيد</span><p>الناصية المقدّمة، والاسم كله بيعطي إحساس بالطموح.</p></div>
+    <div class="item"><span class="nm"><span class="idx">8</span>أثيلة كنت</span><p>الأثيلة يعني الأصيلة العريقة. كنت مقاطعة بجنوب شرق إنجلترا بيسموها «حديقة إنجلترا» لكترة بساتينها، وفيها مدينة كانتربري التاريخية.</p></div>
+    <div class="item"><span class="nm"><span class="idx">9</span>سِمات الضباب</span><p>لندن معروفة بلقب «مدينة الضباب» من أيام الضباب الكثيف اللي كان يغطيها بالقرنين التاسع عشر والعشرين.</p></div>
+    <div class="item"><span class="nm"><span class="idx">10</span>رِواق برايتون</span><p>الرواق الممر المسقوف. برايتون مدينة ساحلية بجنوب إنجلترا، مشهورة برصيفها البحري الطويل وقصر «رويال بافيليون» بطرازه الشرقي.</p></div>
+  </div>
+  <footer><span>اقتراحات اسم الشركة</span><span>3</span></footer>
+</section>
+
+<section class="page">
+  <div class="band"><span class="b1"></span><span class="b2"></span><span class="b3"></span></div>
+
+  <h2 style="margin-top:6mm"><span class="emo">🎯</span>ترشيحي الشخصي</h2>
+  <div class="picks">
+    <div class="pick"><div class="medal">1</div><div><div class="nm">حجر يورك للمقاولات</div><p>بيوصل فكرة البناء والأصل البريطاني بأقصر طريق، وفرصة التشابه شبه معدومة.</p></div></div>
+    <div class="pick"><div class="medal">2</div><div><div class="nm">صدى ألبيون</div><p>اسم مرن بيصلح للمقاولات ولأي نشاط بعدين، وإله وقع راقي.</p></div></div>
+    <div class="pick"><div class="medal">3</div><div><div class="nm">مِدماك هايلاند للمقاولات</div><p>تركيب نادر جداً، وكلمة «مدماك» بيفهمها أهل البناء فوراً.</p></div></div>
+  </div>
+
+  <div class="warn">
+    <b class="t">قبل ما تعتمدوا الاسم:</b>
+    <ul>
+      <li>إذا الشركة رح تتسجل كـ<b>«فرع شركة أجنبية»</b>، فاسمها لازم يكون نفس اسم الشركة البريطانية. الاسم الجديد بيمشي بس إذا عم تفتحوا <b>شركة سعودية جديدة</b> بتملكها الشركة البريطانية (بترخيص من وزارة الاستثمار).</li>
+      <li>افحصوا الاسم واحجزوه من خدمة <b>«حجز الاسم التجاري»</b> على منصة المركز السعودي للأعمال، والنتيجة بتطلع فوراً.</li>
+      <li>ابعدوا عن كلمات متل: ملكي، المملكة، السعودية، الوطنية، الخليج، وأي كلمة دينية أو سياسية.</li>
+      <li>جهّزوا 3 أو 4 أسماء بالترتيب، وإذا انرفض الأول بتقدّموا التاني على طول.</li>
+    </ul>
+  </div>
+  <footer><span>اقتراحات اسم الشركة</span><span>4</span></footer>
+</section>
+
+</body>
+</html>
